@@ -1,0 +1,1 @@
+Character class is directly tied to a character's level and ability/skill growth.  Some weapons, equipment, and skills may be locked to certain classes.  A player can be change their class, but each class levels separately and have their own skill levels.
